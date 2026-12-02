@@ -89,7 +89,7 @@ export default function PrivatePoolResortsBlogPage() {
         {/* Article Body */}
         <article className="prose prose-lg max-w-none text-gray-700 space-y-6 text-justify">
           <p>
-            Imagine waking up to mist-covered landscapes, breathing in fresh mountain air and enjoying a refreshing swim in your own private pool. If you are searching for <strong>Wayanad resorts with private pool</strong>, <Link href="/" className="text-primary hover:underline font-medium">Ashirvadh Nature Resort</Link> offers an inviting combination of privacy, luxury and natural beauty. Located in Krishnagiri, Wayanad, this premium nature resort provides an exceptional setting for romantic holidays, family vacations and peaceful weekend escapes.
+            Imagine waking up to mist-covered landscapes, breathing in fresh mountain air and enjoying a refreshing swim in your own private pool. If you are searching for <strong>Wayanad resorts with private pool</strong>, <Link href="/" className="text-primary hover:underline font-medium">Ashirvadh Nature Resort</Link> offers an inviting combination of privacy, luxury and natural beauty. Located in <Link href="/blog/resorts-in-krishnagiri-wayanad/" className="text-primary hover:underline font-medium">Krishnagiri, Wayanad</Link>, this premium nature resort provides an exceptional setting for romantic holidays, family vacations and peaceful weekend escapes.
           </p>
 
           <h2 className="text-2xl md:text-3xl font-serif text-primary mt-12 mb-6">
@@ -99,24 +99,32 @@ export default function PrivatePoolResortsBlogPage() {
             A private pool villa transforms an ordinary holiday into a more personal and memorable experience. From refreshing morning swims to peaceful evenings surrounded by greenery, guests can enjoy their vacation at their own pace.
           </p>
           <p>
-            Ashirvadh Nature Resort offers thoughtfully designed pool villas that allow travellers to reconnect with nature while enjoying premium accommodation.
+            Ashirvadh Nature Resort offers thoughtfully designed <Link href="/rooms/pool-villas/" className="text-primary hover:underline font-medium">pool villas</Link> that allow travellers to reconnect with nature while enjoying premium accommodation.
           </p>
 
           <h3 className="text-xl md:text-2xl font-serif text-black mt-8 mb-4">
             Coffee Land Pool Villa
           </h3>
           <p>
-            The Coffee Land Pool Villa is an excellent choice for couples and travellers seeking privacy. Its scenic surroundings, comfortable interiors and private swimming pool create a relaxing atmosphere for romantic escapes, anniversaries and honeymoon vacations.
+            The <Link href="/rooms/coffee-land-pool-villa/" className="text-primary hover:underline font-medium">Coffee Land Pool Villa</Link> is an excellent choice for couples and travellers seeking privacy. Its scenic surroundings, comfortable interiors and private swimming pool create a relaxing atmosphere for romantic escapes, anniversaries and honeymoon vacations.
           </p>
 
           <h3 className="text-xl md:text-2xl font-serif text-black mt-8 mb-4">
             Coffee Land Family Pool Villa
           </h3>
           <p>
-            Designed for memorable family holidays, the Coffee Land Family Pool Villa offers spacious accommodation and an enjoyable poolside experience. Families can spend quality time together, relax and create beautiful memories away from their everyday routines.
+            Designed for memorable family holidays, the <Link href="/rooms/coffee-land-family-pool-villa/" className="text-primary hover:underline font-medium">Coffee Land Family Pool Villa</Link> offers spacious accommodation and an enjoyable poolside experience. Families can spend quality time together, relax and create beautiful memories away from their everyday routines.
           </p>
           <p>
-            These accommodation options make Ashirvadh an attractive choice among Wayanad resorts with private pool.
+            These accommodation options make Ashirvadh an attractive choice among{" "}
+            <a
+              href="https://www.tripadvisor.co.uk/Hotel_Review-g6033149-d34665421-Reviews-Ashirvadh_Nature_Resort-Meenangadi_Wayanad_District_Kerala.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-medium"
+            >
+              Wayanad resorts with private pool
+            </a>.
           </p>
 
           <h2 className="text-2xl md:text-3xl font-serif text-primary mt-12 mb-6">
@@ -160,13 +168,23 @@ export default function PrivatePoolResortsBlogPage() {
             Enjoy a Memorable Family Vacation
           </h2>
           <p>
-            Families searching for resorts in Wayanad often look for spacious accommodation, recreational facilities and opportunities to spend time together.
+            Families searching for{" "}
+            <Link href="/blog/best-resorts-in-wayanad-for-family/" className="text-primary hover:underline font-medium">
+              resorts in Wayanad
+            </Link>{" "}
+            often look for spacious accommodation, recreational facilities and opportunities to spend time together.
           </p>
           <p>
-            Ashirvadh Nature Resort caters to these preferences through its family pool villas, indoor games, infinity pool and inviting outdoor spaces. Guests can also explore different accommodation categories, including Cardamom Suite Rooms, Cinnamon Luxury Rooms, Clove Deluxe Rooms and Pepper Villas.
+            Ashirvadh Nature Resort caters to these preferences through its family pool villas, indoor games, infinity pool and inviting outdoor spaces. Guests can also explore different accommodation categories, including{" "}
+            <Link href="/rooms/cardamom-suite-rooms/" className="text-primary hover:underline font-medium">Cardamom Suite Rooms</Link>,{" "}
+            <Link href="/rooms/cinnamon-luxury-room/" className="text-primary hover:underline font-medium">Cinnamon Luxury Rooms</Link>,{" "}
+            <Link href="/rooms/clove-deluxe-rooms/" className="text-primary hover:underline font-medium">Clove Deluxe Rooms</Link> and{" "}
+            <Link href="/rooms/pepper-villa/" className="text-primary hover:underline font-medium">Pepper Villas</Link>.
           </p>
           <p>
-            Every stay offers an opportunity to step away from busy schedules and enjoy meaningful moments with loved ones.
+            Every stay offers an opportunity to step away from busy schedules and enjoy meaningful moments with loved ones. You can also preview the property through our{" "}
+            <Link href="/ashirvad360/" className="text-primary hover:underline font-medium">360° virtual tour</Link> or browse the{" "}
+            <Link href="/gallery/" className="text-primary hover:underline font-medium">photo gallery</Link>.
           </p>
 
           <h2 className="text-2xl md:text-3xl font-serif text-primary mt-12 mb-6">
@@ -186,10 +204,29 @@ export default function PrivatePoolResortsBlogPage() {
             Book Your Private Pool Villa at Ashirvadh Nature Resort
           </h2>
           <p>
-            If you are comparing Wayanad resorts with private pool for your next holiday, Ashirvadh Nature Resort brings together privacy, scenic beauty, premium accommodation and memorable experiences.
+            If you are comparing{" "}
+            <a
+              href="https://www.makemytrip.com/hotels/ashirvadh_nature_resort-details-wayanad.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-medium"
+            >
+              Wayanad resorts with private pool
+            </a>{" "}
+            for your next holiday, Ashirvadh Nature Resort brings together privacy, scenic beauty, premium accommodation and memorable experiences.
           </p>
           <p>
-            Whether it is a honeymoon, family vacation or weekend retreat, discover a destination where relaxation comes naturally.
+            Whether it is a honeymoon, family vacation or weekend retreat, discover a destination where relaxation comes naturally. Explore all{" "}
+            <Link href="/rooms/" className="text-primary hover:underline font-medium">rooms and villas</Link>,{" "}
+            <Link href="/contact/" className="text-primary hover:underline font-medium">contact our team</Link>, or{" "}
+            <a
+              href="https://webreservation.innfinitcrs.co.in/DataExchange?theme=ashirvadh"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-medium"
+            >
+              book your stay online
+            </a>.
           </p>
 
           {/* FAQs Section */}
