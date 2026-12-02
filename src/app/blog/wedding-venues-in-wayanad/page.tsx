@@ -30,7 +30,7 @@ export default function WeddingVenuesBlogPage() {
     },
     {
       q: "5. How can I enquire about wedding arrangements at Ashirvadh Nature Resort?",
-      a: "Visit the official website at https://ashirvadhresorts.com/ or call +91 7594998884 or +91 7594998885 to discuss event requirements, accommodation, and available arrangements."
+      a: "Visit the official website at https://ashirvadhresorts.com/ or call +91 7594998884, +91 7594998885, or +91 90480 67880 to discuss event requirements, accommodation, and available arrangements."
     }
   ];
 
@@ -248,6 +248,10 @@ export default function WeddingVenuesBlogPage() {
                   |{" "}
                   <a href="tel:+917594998885" className="text-primary font-medium hover:underline">
                     +91 7594998885
+                  </a>{" "}
+                  |{" "}
+                  <a href="tel:+919048067880" className="text-primary font-medium hover:underline">
+                    +91 90480 67880
                   </a>
                 </span>
               </div>
@@ -260,7 +264,7 @@ export default function WeddingVenuesBlogPage() {
                 Enquire for Events
               </Link>
               <a
-                href="https://wa.me/917594998884?text=Hi%2C%20I%20am%20interested%20in%20wedding%20and%20event%20arrangements%20at%20Ashirvadh%20Nature%20Resort"
+                href="https://wa.me/919048067880?text=Hi%2C%20I%20am%20interested%20in%20wedding%20and%20event%20arrangements%20at%20Ashirvadh%20Nature%20Resort"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center px-6 py-3 rounded-full border border-primary text-primary font-medium hover:bg-primary/5 transition-colors"
