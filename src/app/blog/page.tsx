@@ -10,6 +10,13 @@ export const metadata: Metadata = {
 
 const blogPosts = [
   {
+    title: "Wayanad Resorts with Private Pool: Discover a Luxurious Escape at Ashirvadh Nature Resort",
+    description: "Discover Wayanad resorts with private pool at Ashirvadh Nature Resort. Enjoy luxury villas, scenic views and memorable family holidays.",
+    image: "/BLOG/wayanad-resorts-with-private-pool.jpg",
+    link: "/blog/wayanad-resorts-with-private-pool",
+    date: "Dec 02, 2026"
+  },
+  {
     title: "Resorts in Krishnagiri, Wayanad: Experience Nature, Luxury and Relaxation",
     description: "Discover one of the best resorts in Krishnagiri, Wayanad. Enjoy luxury villas, private pools, scenic views and peaceful nature stays at Ashirvadh Resorts.",
     image: "/blog/resorts-in-krishnagiri.jpg",

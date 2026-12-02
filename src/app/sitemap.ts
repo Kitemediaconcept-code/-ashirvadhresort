@@ -49,6 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     },
     {
+      url: `${baseUrl}/blog/wayanad-resorts-with-private-pool/`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
       url: `${baseUrl}/blog/resorts-in-krishnagiri-wayanad/`,
       lastModified: new Date(),
       changeFrequency: "monthly",
