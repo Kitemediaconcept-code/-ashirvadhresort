@@ -10,6 +10,13 @@ export const metadata: Metadata = {
 
 const blogPosts = [
   {
+    title: "Best Resorts in Wayanad for Family Christmas Holidays",
+    description: "Celebrate Christmas at Ashirvadh Nature Resort in Krishnagiri, Wayanad with family pool villas, festive dining, indoor games, and Edakkal Caves visits.",
+    image: "/BLOG/best-resorts-in-wayanad-for-family-christmas-holidays.jpg",
+    link: "/blog/best-resorts-in-wayanad-for-family-christmas-holidays",
+    date: "Dec 12, 2026"
+  },
+  {
     title: "Wayanad Resorts with Private Pool: Discover a Luxurious Escape at Ashirvadh Nature Resort",
     description: "Discover Wayanad resorts with private pool at Ashirvadh Nature Resort. Enjoy luxury villas, scenic views and memorable family holidays.",
     image: "/BLOG/wayanad-resorts-with-private-pool.jpg",
